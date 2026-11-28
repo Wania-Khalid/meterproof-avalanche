@@ -105,6 +105,7 @@ a { color: #58a6ff; }
 .checks li { padding: 6px 0; }
 .checks li.x::before { content: "❌ "; }
 .checks li.ok::before { content: "✅ "; }
+.checks li.warn::before { content: "⚠️ "; }
 
 footer { margin-top: 32px; color: var(--muted); font-size: 13px; }
 
