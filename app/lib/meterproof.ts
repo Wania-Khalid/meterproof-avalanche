@@ -1,4 +1,4 @@
-import { createPublicClient, http, parseAbi } from "viem";
+import { createPublicClient, fallback, http, parseAbi } from "viem";
 import { avalancheFuji } from "viem/chains";
 
 export const chain = avalancheFuji;
