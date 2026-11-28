@@ -1,7 +1,7 @@
 [build]
   base = "app"
   command = "npm install && npm run build"
-  publish = ".next"
+  publish = "out"
 
 [build.environment]
   NEXT_PUBLIC_CONTRACT_ADDRESS = "0xA252651C4bEb93287C4e2E2daB7334A953CcD700"
